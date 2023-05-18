@@ -4,19 +4,19 @@ These are the pieces of equipment we have in our Studio:
 
 [ARP 2600](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/ARP-2600)
 
-Buchla 100 Series
+[Buchla 100 Series](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Buchla-100)
 
-MOTM
+[MOTM](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/MOTM)
 
-EMS Putney VCS3
+[EMS Putney VCS3](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/VCS3)
 
-Korg MS-20
+[Korg MS-20](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Korg-MS-20)
 
-Minimoog
+[Minimoog](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Minimoog)
 
-ARP Odyssey
+[ARP Odyssey](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/ARP-Odyssey)
 
-Fairlight CMI
+[Fairlight CMI](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Fairlight-CMI)
 
-Yamaha DX7
+[Yamaha DX7](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Yamaha-DX7)
 
