@@ -2,6 +2,8 @@ Welcome to the NYU-Studio-B-Documentation wiki!
 
 These are the pieces of equipment we have in our Studio:
 
+Synthesizers:
+
 [ARP 2600](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/ARP-2600)
 
 [Buchla 100 Series](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Buchla-100)
@@ -19,4 +21,11 @@ These are the pieces of equipment we have in our Studio:
 [Fairlight CMI](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Fairlight-CMI)
 
 [Yamaha DX7](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Yamaha-DX7)
+
+Rack Gear:
+
+Tape Gear:
+
+Misc:
+
 
