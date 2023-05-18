@@ -1,5 +1,3 @@
-Welcome to the NYU-Studio-B-Documentation wiki!
-
 These are the pieces of equipment we have in our Studio:
 
 Synthesizers:
