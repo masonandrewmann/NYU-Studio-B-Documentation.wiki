@@ -24,6 +24,9 @@ Rack Gear:
 
 Tape Gear:
 
+
+[Otari MX5050](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Otari-MX5050)
+
 Misc:
 
 
