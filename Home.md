@@ -23,14 +23,23 @@ Synthesizers:
 Rack Gear:
 
 Marantz PMD321 CD Player
+
 TASCAM DA-45HR DAT Recorder
+
 Technical Pro Urec7 SD/USB Recorder
+
 Digidesign MTP AV Midi Timepiece
+
 E-MU Proteus 2000 Sound Module
+
 Kurzweil K2500S Sampler
+
 Korg Wavestation
+
 E-MU Systems Proteus 3 World Sound Module
+
 Yamaha TG77 Tone Generator
+
 
 Tape Gear:
 
