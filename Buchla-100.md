@@ -34,5 +34,7 @@ Touch Controlled Voltage Source: CV1 decay and offset not working
 
 Sequential Voltage Source: Bulbs all dim. Pulse 8 output not working
 
+Timing Generator: Output pulse jacks loose
+
 
 # Repair Log:
