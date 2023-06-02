@@ -1,6 +1,9 @@
-Resources:
+# Resources:
 
-Known Issues:
+# Known Issues:
+Pitch knobs loose
 
-Repair Log:
+CV Meter not responsive
+
+# Repair Log:
 
