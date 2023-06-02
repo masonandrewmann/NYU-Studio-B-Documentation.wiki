@@ -1,4 +1,4 @@
-NOTE: This synth is in bad shape right now, I do not recommend trying to use it
+NOTE: This synth isn't working very well right now, I do not recommend trying to use it
 
 # Resources
 
