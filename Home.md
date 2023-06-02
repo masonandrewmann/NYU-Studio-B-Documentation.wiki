@@ -20,6 +20,8 @@ Synthesizers:
 
 [Yamaha DX7](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Yamaha-DX7)
 
+[Cat Octave](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Cat-Octave)
+
 Rack Gear:
 
 Marantz PMD321 CD Player
