@@ -1,6 +1,8 @@
-Resources:
+# Resources:
 
-Known Issues:
+# Known Issues:
+Sliders almost all broken
+Sticky keys
 
-Repair Log:
+# Repair Log:
 
