@@ -11,13 +11,28 @@ Row 3 Column 5 (Dual attack generator): Left attack knob is messed up, lots of d
 
 Row 1 Column 2 (Resonant Filter): Not sure what exactly this is supposed to do, left CV input does nothing, right one seems to increase amplitude of a resonant filter
 
-Sequential Voltage Source: pulse output 9 is missing an LED and trigger is not present, pulse output 14 trigger is not present and LED does not light up, pulse output 16 is missing an LED and trigger is not present
+Sequential Voltage Source: pulse output 9 is missing a Bulb and trigger is not present, pulse output 14 trigger is not present and Bulb does not light up, pulse output 16 is missing a Bulb and trigger is not present
 
 Touch Controller: Finger pressure seems way too sensitive
 
 Timing Pulse Generator: period inconsistent, especially when using internal control. start/stop trigger inputs inconsistent
 
 
+## Left Case
+
+Entire second row nonfunctional, seems to not be receiving power
+
+Row 1, Column 3 (Sharp Cutoff Filter): Mode selection knob is broken off, seems like there are more problems too, haven't fully tested yet.
+
+Row 3, Column 1 (Dual VC Gate): Totally non-functional
+
+Row 3, Column 3 (Portamento): Seems like input 3 is getting sent to all outputs with a fixed portamento time. Input 3 knob seems to be attenuating the signal as turned clockwise, doesn't seem to have an effect on portamento time. Left switched are bypass, right do nothing.
+
+Row 3, Column 5 (Dual Square): Left oscillator no output
+
+Touch Controlled Voltage Source: CV1 decay and offset not working
+
+Sequential Voltage Source: Bulbs all dim. Pulse 8 output not working
 
 
 # Repair Log:
