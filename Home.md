@@ -1,4 +1,4 @@
-These are the pieces of equipment we have in our Studio:
+These are the pieces of equipment we have in Studio B:
 
 # Synthesizers:
 
