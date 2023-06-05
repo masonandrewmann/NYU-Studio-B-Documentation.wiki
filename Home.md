@@ -22,7 +22,7 @@ These are the pieces of equipment we have in our Studio:
 
 [Cat Octave](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Cat-Octave)
 
-Rack Gear:
+# Rack Gear:
 
 Marantz PMD321 CD Player
 
@@ -43,11 +43,11 @@ E-MU Systems Proteus 3 World Sound Module
 Yamaha TG77 Tone Generator
 
 
-Tape Gear:
+# Tape Gear:
 
 
 [Otari MX5050](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Otari-MX5050)
 
-Misc:
+# Misc:
 
 
