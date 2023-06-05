@@ -1,6 +1,6 @@
 These are the pieces of equipment we have in our Studio:
 
-Synthesizers:
+# Synthesizers:
 
 [ARP 2600](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/ARP-2600)
 
