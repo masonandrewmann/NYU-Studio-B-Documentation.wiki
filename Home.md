@@ -49,5 +49,5 @@ Yamaha TG77 Tone Generator
 [Otari MX5050](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Otari-MX5050)
 
 # Misc:
-[MIDI Setup] (https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/MIDI-SETUP)
+[MIDI Setup](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/MIDI-SETUP)
 
