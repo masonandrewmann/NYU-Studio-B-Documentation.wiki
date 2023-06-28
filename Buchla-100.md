@@ -32,9 +32,12 @@ Row 3, Column 5 (Dual Square): Left oscillator no output
 
 Touch Controlled Voltage Source: CV1 decay and offset not working
 
+
 Sequential Voltage Source: Bulbs all dim. Pulse 8 output not working
 
 Timing Generator: Output pulse jacks loose
+
+JUNE 28 UPDATE: last week all voltage output from bottom right (sequencer and touch controlled voltage controlled source) stopped outputting. Suspect it's a power supply issue because they both stopped working at the same time.
 
 
 # Repair Log:
