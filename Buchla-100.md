@@ -37,7 +37,7 @@ Sequential Voltage Source: Bulbs all dim. Pulse 8 output not working
 
 Timing Generator: Output pulse jacks loose
 
-JUNE 28 UPDATE: last week all voltage output from bottom right (sequencer and touch controlled voltage controlled source) stopped outputting. Suspect it's a power supply issue because they both stopped working at the same time.
+JUNE 28 UPDATE: last week all voltage output from bottom left case sequencer and touch controlled voltage controlled source stopped functioning. I suspect it may be a power supply issue because they both stopped working at the same time.
 
 
 # Repair Log:
