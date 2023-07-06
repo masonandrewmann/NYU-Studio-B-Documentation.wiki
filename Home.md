@@ -34,7 +34,7 @@ Digidesign MTP AV Midi Timepiece
 
 E-MU Proteus 2000 Sound Module
 
-Kurzweil K2500S Sampler
+[Kurzweil K2500S Sampler](https://github.com/masonandrewmann/NYU-Studio-B-Documentation/wiki/Kurzweil-K2500S-Sampler)
 
 Korg Wavestation
 
