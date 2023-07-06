@@ -1,6 +1,22 @@
 To send MIDI to instruments we use our two MIDI distribution units, the MIDI Timepieces #3 and #4
 
-I am in the process of documenting all connections but for now these are some of the important connections.
+The output channels are currently mislabeled in the computer however the following connections have been tested.
+
+
+MIDI TIMEPIECE 3 OUT 3 goes to Proteus 2000 (currently labelled DX7)
+MIDI TIMEPIECE 3 OUT 4 goes to K2500RS Sampler
+MIDI TIMEPIECE 3 OUT 5 goes to Korg Wavestation A/D
+MIDI TIMEPIECE 3 OUT 6 goes to Proteus 3
+MIDI TIMEPIECE 3 OUT 7 goes to TG77 (currently labelled Roli Seaboard)
+
+MIDI TIMEPIECE 4 OUT 5 goes to MOTM
+MIDI TIMEPIECE 4 OUT 7 goes to DX7 (currently labelled TG77)
+
+
+
+
+
+
 
 
 # MIDI to MOTM: Timepiece #4 Output #5 (Labelled as MOTM in some programs on computer)
