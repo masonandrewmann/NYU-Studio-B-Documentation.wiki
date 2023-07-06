@@ -1,6 +1,6 @@
-Resources:
+# Resources:
 
-Known Issues:
+# Known Issues:
 
-Repair Log:
+# Repair Log:
 
