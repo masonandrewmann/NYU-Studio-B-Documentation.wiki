@@ -6,11 +6,15 @@ The output channels are currently mislabeled in the computer however the followi
 MIDI TIMEPIECE 3 OUT 3 goes to Proteus 2000 (currently labelled DX7)
 
 MIDI TIMEPIECE 3 OUT 4 goes to K2500RS Sampler
+
 MIDI TIMEPIECE 3 OUT 5 goes to Korg Wavestation A/D
+
 MIDI TIMEPIECE 3 OUT 6 goes to Proteus 3
+
 MIDI TIMEPIECE 3 OUT 7 goes to TG77 (currently labelled Roli Seaboard)
 
 MIDI TIMEPIECE 4 OUT 5 goes to MOTM
+
 MIDI TIMEPIECE 4 OUT 7 goes to DX7 (currently labelled TG77)
 
 
