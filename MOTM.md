@@ -5,6 +5,8 @@
 
 R3-C3: MOTM-420 VCF mode switch snapped off
 
+Row1-Col3 MOTM-101 white noise output is low PRE-TRIMMER, also causes pink noise and input to s&h to be low
+
 
 
 # Repair Log:
