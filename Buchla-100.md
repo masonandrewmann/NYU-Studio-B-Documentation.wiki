@@ -45,6 +45,12 @@ Top left case power distro (which comes from bottom box) tested: -15v note prese
 
 Top power supply box is not anchored to anything. It is only wired to the portamento and the weird middle panel, haven't tested voltages yet.
 
+
+Bottom left VC gate is not connected to power.
+
+Row 3, Column 5 (Dual Square): Left oscillator still no output after shorting RCA cables removed, likely damaged that half of the circuit
+
+
 # Repair Log:
 
 July 21, 2023: removed patch panel from top right of left case. None of the jacks were wired to anything and RCA cables were dangling from the back shorting out several other boards... DON'T DO THAT!
