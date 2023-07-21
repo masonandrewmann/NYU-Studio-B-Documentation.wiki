@@ -39,6 +39,9 @@ Timing Generator: Output pulse jacks loose
 
 JUNE 28 UPDATE: last week all voltage output from bottom left case sequencer and touch controlled voltage controlled source stopped functioning. I suspect it may be a power supply issue because they both stopped working at the same time.
 
+# Repair Notes
+
+Top left case power distro (which comes from bottom box) tested: -15v note present, though it doesn't look like any of the modules use it. +24 volts labelled as +28 but measured as +24.5 which matches schematics. Power to bottom of case comes from same supply and seems to be getting there okay.Top power supply box is not anchored to anything, and as far as I can tell, is only wired to the portamento? Why is it there?
 
 # Repair Log:
 
