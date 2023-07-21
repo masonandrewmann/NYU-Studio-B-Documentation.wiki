@@ -50,6 +50,8 @@ Bottom left VC gate is not connected to power.
 
 Row 3, Column 5 (Dual Square): Left oscillator still no output after shorting RCA cables removed, likely damaged that half of the circuit
 
+Middle column is Buchla 410 Module Cluster: https://www.memsproject.info/410-module-cluster
+
 
 
 
