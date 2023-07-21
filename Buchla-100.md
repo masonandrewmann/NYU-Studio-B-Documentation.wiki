@@ -41,3 +41,5 @@ JUNE 28 UPDATE: last week all voltage output from bottom left case sequencer and
 
 
 # Repair Log:
+
+July 21, 2023: removed patch panel from top right of left case. None of the jacks were wired to anything and RCA cables were dangling from the back shorting out several other boards... DON'T DO THAT!
