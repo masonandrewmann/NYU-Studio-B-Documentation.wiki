@@ -22,7 +22,7 @@ Timing Pulse Generator: period inconsistent, especially when using internal cont
 
 Entire second row nonfunctional, seems to not be receiving power
 
-Row 1, Column 3 (Sharp Cutoff Filter): Mode selection knob is broken off, seems like there are more problems too, haven't fully tested yet.
+Row 1, Column 3 (Sharp Cutoff Filter): Mode selection knob is broken off, seems like there are more problems too, haven't fully tested yet. Power supply wires are loose, need to be re-soldered.
 
 Row 3, Column 1 (Dual VC Gate): Totally non-functional
 
@@ -41,7 +41,9 @@ JUNE 28 UPDATE: last week all voltage output from bottom left case sequencer and
 
 # Repair Notes
 
-Top left case power distro (which comes from bottom box) tested: -15v note present, though it doesn't look like any of the modules use it. +24 volts labelled as +28 but measured as +24.5 which matches schematics. Power to bottom of case comes from same supply and seems to be getting there okay.Top power supply box is not anchored to anything, and as far as I can tell, is only wired to the portamento? Why is it there?
+Top left case power distro (which comes from bottom box) tested: -15v note present, though it doesn't look like any of the modules use it. +24 volts labelled as +28 but measured as +24.5 which matches schematics. Power to bottom of case comes from same supply and seems to be getting there okay.
+
+Top power supply box is not anchored to anything. It is only wired to the portamento and the weird middle panel, haven't tested voltages yet.
 
 # Repair Log:
 
