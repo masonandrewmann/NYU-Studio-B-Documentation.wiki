@@ -43,7 +43,7 @@ JUNE 28 UPDATE: last week all voltage output from bottom left case sequencer and
 
 Top left case power distro (which comes from bottom box) tested: -15v note present, though it doesn't look like any of the modules use it. +24 volts labelled as +28 but measured as +24.5 which matches schematics. Power to bottom of case comes from same supply and seems to be getting there okay.
 
-Top power supply box is not anchored to anything. It is only wired to the portamento and the weird middle panel, haven't tested voltages yet. Found blown 1.5A fuse on 120v input.
+Top power supply box is not anchored to anything. It is only wired to the portamento and the weird middle panel, haven't tested voltages yet. Found blown 1.5A fuse on 120v input. Replaced fuse, power doesn't seem to be immediately returning, hopefully I can find any documentation of the 410 Module Cluster power supply box.
 
 
 Bottom left VC gate is not connected to power.
