@@ -11,7 +11,7 @@ Row 1 Column 2 (Resonant Filter): Not sure what exactly this is supposed to do, 
 
 Sequential Voltage Source: missing two bulbs and three red bulb caps. steps without bulb do not output pulses
 
-Touch Controller: Finger pressure seems way too sensitive
+Touch Controller: Finger pressure seems way too sensitive (not sure of cause, need to look at schematic)
 
 
 ## Left Case
