@@ -6,12 +6,14 @@ Row 3 Column 4 (Sin/Saw generator): NOTE: middle banana jack input looks like it
 
 ## Right Case:
 
+Control voltage processor, left internal knob is really scratchy
 
 Row 1 Column 2 (Resonant Filter): Not exactly sure what this module is supposed to do, DIY module built onto old reverb driver panel. 
 
 Sequential Voltage Source: missing two bulbs and three red bulb caps. steps without bulb do not output pulses
 
 Touch Controller: Finger pressure seems way too sensitive (not sure of cause, need to look at schematic)
+
 
 
 ## Left Case
