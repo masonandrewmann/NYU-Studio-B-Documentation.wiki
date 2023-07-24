@@ -3,11 +3,11 @@
 # Known Issues:
 
 ## Right Case:
-Row 3 Column 4 (Sin/Saw generator): waveshape CV inputs control the pitch
+Row 3 Column 4 (Sin/Saw generator): NOTE: middle banana jack input looks like it is tied to waveshape but it is a freq control input.
 
 Row 1 Column 2 (Resonant Filter): Not sure what exactly this is supposed to do, left CV input does nothing, right one seems to increase amplitude of a resonant filter
 
-Sequential Voltage Source: pulse output 9 is missing a Bulb and trigger is not present, pulse output 14 trigger is not present and Bulb does not light up, pulse output 16 is missing a Bulb and trigger is not present
+Sequential Voltage Source: missing two bulbs and three red bulb caps. steps without bulb do not output pulses
 
 Touch Controller: Finger pressure seems way too sensitive
 
@@ -55,4 +55,4 @@ Portamento is a DIY and some of the ICs have fallen out of sockets
 
 July 21, 2023: removed patch panel from top right of left case. None of the jacks were wired to anything and RCA cables were dangling from the back shorting out several other boards... DON'T DO THAT!
 
-July 24, 2024: replaced blown fuse on 410 Module Cluster power supply box. Row 3 Column 5 (Dual attack generator) cleaned left attack knob which fixed rise-time problem. Row 2 column 1 (Octave filters): added ground jumper and reshaped bent jacks on 1kHz output. Cleaned Period knob on timing pulse generator, eliminated timing glitches.
+July 24, 2024: replaced blown fuse on 410 Module Cluster power supply box. Row 3 Column 5 (Dual attack generator) cleaned left attack knob which fixed rise-time problem. Row 2 column 1 (Octave filters): added ground jumper and reshaped bent jacks on 1kHz output. Cleaned Period knob on timing pulse generator, eliminated timing glitches. Cleaned model 112 touch controlled voltage source, it did not fix the sensitivity issue.
