@@ -18,7 +18,7 @@ Touch Controller: Finger pressure seems way too sensitive (not sure of cause, ne
 
 Entire second row nonfunctional, seems to not be receiving power
 
-Row 1, Column 3 (Sharp Cutoff Filter): Need d-shaft knob for mode selection switch. Lowpass internal frequency control knob is broken.
+Row 1, Column 3 (Sharp Cutoff Filter): Need d-shaft knob for mode selection switch. Lowpass internal frequency control knob is broken (clearly not an original pot, labelled 1B3, probably 1k linear but from schematic seems like it should be a 10k linear).
 
 Row 3, Column 1 (Dual VC Gate): Totally non-functional
 
