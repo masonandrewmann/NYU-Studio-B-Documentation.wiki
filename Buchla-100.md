@@ -1,9 +1,11 @@
 # Resources:
 
+Row 3 Column 4 (Sin/Saw generator): NOTE: middle banana jack input looks like it is tied to waveshape but it is a freq control input.
+
 # Known Issues:
 
 ## Right Case:
-Row 3 Column 4 (Sin/Saw generator): NOTE: middle banana jack input looks like it is tied to waveshape but it is a freq control input.
+
 
 Row 1 Column 2 (Resonant Filter): Not sure what exactly this is supposed to do, left CV input does nothing, right one seems to increase amplitude of a resonant filter
 
