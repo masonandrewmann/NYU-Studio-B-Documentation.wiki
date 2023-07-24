@@ -11,7 +11,9 @@ Sequential Voltage Source: pulse output 9 is missing a Bulb and trigger is not p
 
 Touch Controller: Finger pressure seems way too sensitive
 
-Timing Pulse Generator: period inconsistent, especially when using internal control. start/stop trigger inputs inconsistent
+Timing Pulse Generator:start/stop trigger inputs inconsistent
+
+
 
 
 ## Left Case
@@ -57,4 +59,4 @@ Portamento is a DIY and some of the ICs have fallen out of sockets
 
 July 21, 2023: removed patch panel from top right of left case. None of the jacks were wired to anything and RCA cables were dangling from the back shorting out several other boards... DON'T DO THAT!
 
-July 24, 2024: replaced blown fuse on 410 Module Cluster power supply box. Row 3 Column 5 (Dual attack generator) cleaned left attack knob which fixed rise-time problem. Row 2 column 1 (Octave filters): added ground jumper and reshaped bent jacks on 1kHz output.
+July 24, 2024: replaced blown fuse on 410 Module Cluster power supply box. Row 3 Column 5 (Dual attack generator) cleaned left attack knob which fixed rise-time problem. Row 2 column 1 (Octave filters): added ground jumper and reshaped bent jacks on 1kHz output. Cleaned Period knob on timing pulse generator, eliminated timing glitches.
