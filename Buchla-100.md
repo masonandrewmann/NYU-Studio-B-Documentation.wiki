@@ -28,12 +28,9 @@ Row 3, Column 5 (Dual Square): Left oscillator no output
 
 Touch Controlled Voltage Source: CV1 decay and offset not working
 
-
 Sequential Voltage Source: Bulbs all dim. Pulse 8 output not working
 
 Timing Generator: Output pulse jacks loose
-
-JUNE 28 UPDATE: last week all voltage output from bottom left case sequencer and touch controlled voltage controlled source stopped functioning. I suspect it may be a power supply issue because they both stopped working at the same time.
 
 # Repair Notes
 
@@ -57,4 +54,4 @@ Portamento is a DIY and some of the ICs have fallen out of sockets
 
 July 21, 2023: removed patch panel from top right of left case. None of the jacks were wired to anything and RCA cables were dangling from the back shorting out several other boards... DON'T DO THAT!
 
-July 24, 2024: replaced blown fuse on 410 Module Cluster power supply box. Row 3 Column 5 (Dual attack generator) cleaned left attack knob which fixed rise-time problem. Row 2 column 1 (Octave filters): added ground jumper and reshaped bent jacks on 1kHz output. Cleaned Period knob on timing pulse generator, eliminated timing glitches. Cleaned model 112 touch controlled voltage source, it did not fix the sensitivity issue. Row 3 Column 4 (Sin/Saw generator): cleaned waveshape pots, no longer unbearably noisy. Resonant filter: chiseled down 0.01MF capacitor and resoldered to broken leg, module still doesn't seem to be doing what it is meant to do. On sharp cutoff filter: resoldered ground wire and cleaned mode switch, seemed to fix a lot of problems. Moved bulbs from sharp cutoff filter to 146 Sequential Voltage Source. Fit ICs back into socket on Portamento module. Row 3, Column 1 (Dual VC Gate) labelled no good, but the power just wasn't plugged in, I reconnected it to power bus and it seems to work perfectly!
+July 24, 2024: replaced blown fuse on 410 Module Cluster power supply box. Row 3 Column 5 (Dual attack generator) cleaned left attack knob which fixed rise-time problem. Row 2 column 1 (Octave filters): added ground jumper and reshaped bent jacks on 1kHz output. Cleaned Period knob on timing pulse generator, eliminated timing glitches. Cleaned model 112 touch controlled voltage source, it did not fix the sensitivity issue. Row 3 Column 4 (Sin/Saw generator): cleaned waveshape pots, no longer unbearably noisy. Resonant filter: chiseled down 0.01MF capacitor and resoldered to broken leg, module still doesn't seem to be doing what it is meant to do. On sharp cutoff filter: resoldered ground wire and cleaned mode switch, seemed to fix a lot of problems. Moved bulbs from sharp cutoff filter to 146 Sequential Voltage Source. Fit ICs back into socket on Portamento module. Row 3, Column 1 (Dual VC Gate) labelled no good, but the power just wasn't plugged in, I reconnected it to power bus and it seems to work perfectly! Reseated power on bottom left panel touch sequencer and sequential voltage, and they're working again!
