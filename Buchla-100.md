@@ -11,10 +11,6 @@ Sequential Voltage Source: pulse output 9 is missing a Bulb and trigger is not p
 
 Touch Controller: Finger pressure seems way too sensitive
 
-Timing Pulse Generator:start/stop trigger inputs inconsistent
-
-
-
 
 ## Left Case
 
