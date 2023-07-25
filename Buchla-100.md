@@ -20,11 +20,11 @@ Touch Controller: Finger pressure seems way too sensitive (not sure of cause, ne
 
 ## Left Case
 
-Entire second row nonfunctional, seems to not be receiving power
+Entire second row (Module Cluster Number 410) nonfunctional, issue with power supply
 
 Row 1, Column 3 (Sharp Cutoff Filter): Need d-shaft knob for mode selection switch. Missing two bulbs, maybe tape over the sockets because they look like banana jacks.
 
-Row 3, Column 3 (Portamento): DIY module. Seems like input 3 is getting sent to all outputs with a fixed portamento time. Input 3 knob seems to be attenuating the signal as turned clockwise, doesn't seem to have an effect on portamento time. Left switches are bypass, right do nothing.
+Row 3, Column 3 (Portamento): DIY module. Seems like input 3 is getting sent to all outputs with a fixed portamento time. Input 3 knob seems to be attenuating the signal as turned clockwise, doesn't seem to have an effect on portamento time. Left switches are bypass, right do nothing. Looks like it's powered by the same power supply as the 410, which is why its having problems.
 
 Row 3, Column 5 (Dual Square): Left oscillator no output
 
@@ -39,10 +39,6 @@ Top power supply box is not anchored to anything. It is only wired to the portam
 Row 3, Column 5 (Dual Square): Left oscillator still no output after shorting RCA cables removed, likely damaged that half of the circuit
 
 Middle column is Buchla 410 Module Cluster: https://www.memsproject.info/410-module-cluster :: power supply box houses some of the circuitry including reverb driver. Is the portamento meant to be powered by it?
-
-Portamento is a DIY and some of the ICs have fallen out of sockets
-
-
 
 
 # Repair Log:
