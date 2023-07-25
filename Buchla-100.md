@@ -28,7 +28,7 @@ Row 3, Column 5 (Dual Square): Left oscillator no output
 
 Touch Controlled Voltage Source: CV1 decay and offset not working
 
-Sequential Voltage Source: Pulse 1 & 8 outputs not working
+Sequential Voltage Source: Pulse 1 & 8 outputs not working (check Q12 and Q40 pnp transistors)
 
 # Repair Notes
 
