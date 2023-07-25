@@ -29,7 +29,7 @@ Row 3, Column 5 (Dual Square): Left oscillator no output
 
 Touch Controlled Voltage Source: CV1 decay and offset not working
 
-Sequential Voltage Source: Pulse 1 & 8 outputs not working (check Q12 and Q40 pnp transistors)
+Sequential Voltage Source: Pulse 8 output not working (check related pnp transistors)
 
 # Repair Notes
 
@@ -52,4 +52,4 @@ July 21, 2023: removed patch panel from top right of left case. None of the jack
 
 July 24, 2023: replaced blown fuse on 410 Module Cluster power supply box. Row 3 Column 5 (Dual attack generator) cleaned left attack knob which fixed rise-time problem. Row 2 column 1 (Octave filters): added ground jumper and reshaped bent jacks on 1kHz output. Cleaned Period knob on timing pulse generator, eliminated timing glitches. Cleaned model 112 touch controlled voltage source, it did not fix the sensitivity issue. Row 3 Column 4 (Sin/Saw generator): cleaned waveshape pots, no longer unbearably noisy. Resonant filter: chiseled down 0.01MF capacitor and resoldered to broken leg, module still doesn't seem to be doing what it is meant to do. On sharp cutoff filter: resoldered ground wire and cleaned mode switch, seemed to fix a lot of problems. Moved bulbs from sharp cutoff filter to 146 Sequential Voltage Source. Fit ICs back into socket on Portamento module. Row 3, Column 1 (Dual VC Gate) labelled no good, but the power just wasn't plugged in, I reconnected it to power bus and it seems to work perfectly! Reseated power on bottom left panel touch sequencer and sequential voltage, and they're working again!
 
-July 25, 2023: replaced lowpass frequency control potentiometer on sharp cutoff filter with a working 10k linear pot. Adjusted rotation of step knob on model 123 sequential voltage source to match silkscreen. Cleaned all touch pads.
+July 25, 2023: replaced lowpass frequency control potentiometer on sharp cutoff filter with a working 10k linear pot. Adjusted rotation of step knob on model 123 sequential voltage source to match silkscreen. Cleaned all touch pads. Resoldered broken leg on Model 123 Step 1 transistor
