@@ -1,10 +1,13 @@
 # Resources:
 
-Row 3 Column 4 (Sin/Saw generator): NOTE: middle banana jack input looks like it is tied to waveshape but it is a freq control input.
+
 
 # Known Issues:
 
+Row 3 Column 4 (Sin/Saw generator): NOTE: middle banana jack input looks like it is tied to waveshape but it is a freq control input.
+
 Some CVs work fine within their case but won't control the other one, check ground connection!
+
 ## Right Case:
 
 Control voltage processor, left internal knob is really scratchy
