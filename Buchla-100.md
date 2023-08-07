@@ -40,6 +40,9 @@ Row 3, Column 5 (Dual Square): Left oscillator still no output after shorting RC
 
 Middle column is Buchla 410 Module Cluster: https://www.memsproject.info/410-module-cluster :: power supply box houses some of the circuitry including reverb driver. Is the portamento meant to be powered by it?
 
+144 Dual Square Generator:
+   Neither half working but right half was working somewhat recently. Have been trying to make sense of the schematic. Problem now is that nothing is oscillating, not even the sawtooth generator that triggers the multivibrator. The charging cap for the saw gen is staying high. I think it is supposed to charge down and get reset high by Q3 but it seems like the downwards charging isn't happening. Maybe should probe the outputs of the differential amp on the left but I'll have to do a little more analysis to know what I should be expecting there. Since the board was shorted, it's not unlikely that the transistors just need to be replaced. From my research it seems like 3904 and 3906s should be okay! Maybe I'll do a little more probing and if I can't solve it I'll start replacing those transistors. 
+
 
 # Repair Log:
 
