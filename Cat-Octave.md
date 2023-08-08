@@ -32,3 +32,4 @@ rlly noisy output
 
 # Repair Log
 July 21, 2023: fixed stuck key
+Aug 7, 2023: cleaned all sliders. Found VCO2 and LFO sine wave are out, suspect bad ICs.
