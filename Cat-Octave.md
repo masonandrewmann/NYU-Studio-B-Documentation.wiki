@@ -3,7 +3,8 @@
 # Known Issues
 
 Intermittent noise at output
-LFO sine wave output is a square
+
+LFO delay doesn't work
 
 
 # Repair Log
