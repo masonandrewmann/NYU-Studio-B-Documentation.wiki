@@ -26,7 +26,7 @@ Row 1, Column 3 (Sharp Cutoff Filter): Need d-shaft knob for mode selection swit
 
 Row 3, Column 3 (Portamento): DIY module. Seems like input 3 is getting sent to all outputs with a fixed portamento time. Input 3 knob seems to be attenuating the signal as turned clockwise, doesn't seem to have an effect on portamento time. Left switches are bypass, right do nothing. Looks like it's powered by the same power supply as the 410, which is why its having problems.
 
-Row 3, Column 5 (Dual Square): Left oscillator no output
+Row 3, Column 5 (Dual Square): Both oscillators have no output
 
 Touch Controlled Voltage Source: CV1 decay and offset not working
 
